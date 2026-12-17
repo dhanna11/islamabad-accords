@@ -129,7 +129,7 @@ No-prejudice: nobody formally concedes sovereignty, transit rights, or economic 
 Sovereign and military fleets excepted
 - The lane arrangement governs commercial traffic
 - Any state’s warships and government vessels, and the coastal states’ state-owned commercial fleets, transit by either route, in recognition of sovereign interests, rights, and balance of power
-Oil for oil: Iranian energy exports pass the US blockade; Iran’s attacks on energy shipping halt. Food and medicine pass both ways. The rest lifts at the Armistice Gate.
+Oil for oil: Iranian energy exports pass the US blockade; Iran’s attacks on energy shipping halt. The rest lifts at the Armistice Gate.
 The oil waiver returns
 - Restored under MoU ¶10 once the June US–Iran deconfliction cell is staffed and operational
 - Worth real money inside an architectural roadmap
@@ -547,7 +547,7 @@ And this doesn’t count the damage to the human condition.
 ### What changes hands at each gate
 *The gates, trade by trade*
 - **H1 · Deconfliction cell** · Iran and its allies give: IRGC Navy and CENTCOM officers staff the June cell · The US and the region give: The oil waiver returns, under MoU ¶10 · Settles when: The cell is staffed and operational
-- **H2 · Oil for oil** · Iran and its allies give: Attacks on energy shipping halt · food and medicine pass to the Gulf · The US and the region give: Iranian energy exports pass the blockade · food and medicine pass to Iran · Settles when: Each voyage passes unharmed · held until the Armistice Gate
+- **H2 · Oil for oil** · Iran and its allies give: Attacks on energy shipping halt · The US and the region give: Iranian energy exports pass the blockade · Settles when: Each voyage passes unharmed · held until the Armistice Gate
 - **N0** · Iran and its allies give: Preliminary IAEA access, a first visit · The US and the region give: The interest on the Qatar-held $6B · Settles when: The IAEA completes the visit
 - **N1** · Iran and its allies give: Interim IAEA access regime in place · The US and the region give: $6B+ released · Settles when: An IAEA report confirms inspectors back at all declared sites
 - **N2** · Iran and its allies give: HEU recovered and downblended in Iran · The US and the region give: $5B+ released · Settles when: The IAEA verifies the downblending
@@ -558,7 +558,7 @@ And this doesn’t count the damage to the human condition.
 ### Splitting the difference on who moves first
 *Reversible steps left, the rest once the architecture is agreed*
 - **Ceasefire on all fronts** · Iran wants first: A permanent end to the war · America wants first: Talks, under a temporary, indefinite pause in hostilities · How the sequence splits it: The All-Fronts Ceasefire now · a permanent armistice once the Hudna is formalized
-- **The blockade and the strait** · Iran wants first: The blockade lifted within 7 days, then the strait reopens · America wants first: The strait reopened, then the blockade eases · How the sequence splits it: The deconfliction cell first, then oil moves both ways at once, with food and medicine · the rest of the blockade lifts once the architecture is agreed
+- **The blockade and the strait** · Iran wants first: The blockade lifted within 7 days, then the strait reopens · America wants first: The strait reopened, then the blockade eases · How the sequence splits it: The deconfliction cell first, then oil moves both ways at once · the rest of the blockade lifts once the architecture is agreed
 - **Oil waivers** · Iran wants first: Restored within 7 days · America wants first: Only after nuclear concessions · How the sequence splits it: Restored once the deconfliction cell is stood up, kept with ongoing coordination
 - **Uranium and relief** · Iran wants first: Relief, then downblending on site · America wants first: The uranium handed over, then relief · How the sequence splits it: On-site downblending, agreed in Art. 8, starts early and relief is paid against it · custody of the rest once the architecture is agreed
 - **Frozen funds** · Iran wants first: All of it on signing · America wants first: Nothing until the uranium is dealt with · How the sequence splits it: One release after each verified step · a large chunk once the architecture is agreed, with a carve-out for regional reconstruction
